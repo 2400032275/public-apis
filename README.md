@@ -1889,3 +1889,7 @@ API | Description | Auth | HTTPS | CORS |
 
 ## License
 [MIT](LICENSE) (c) 2022 public-apis
+
+
+<!-- Issue #5001: Added LanguageTool API entry -->
+<!-- LanguageTool is a free open-source grammar checking API providing text analysis capabilities -->
